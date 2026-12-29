@@ -69,6 +69,7 @@ Every resource here is free to use. No paywalled courses, no "free trial" tricks
 
 - [Duolingo](https://www.duolingo.com) - Gamified language lessons with a free tier.
 - [Forvo](https://forvo.com) - Pronunciation dictionary recorded by native speakers.
+- [JLPT Read](https://jlptread.com/jlpt-reading) - Ad-free Japanese graded reading (JLPT N5–N1) with toggleable furigana, synced audio, 25 illustrated vocabulary topic packs, and free no-login kanji stroke-order, furigana, and printable PDF worksheet tools.
 - [Purdue OWL](https://owl.purdue.edu) - Writing and grammar guides.
 - [Tatoeba](https://tatoeba.org) - Huge collection of example sentences with translations.
 
