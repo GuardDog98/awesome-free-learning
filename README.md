@@ -78,6 +78,7 @@ Every resource here is free to use. No paywalled courses, no "free trial" tricks
 ## Learning Tools
 
 - [Anki](https://apps.ankiweb.net) - Free, open-source spaced repetition flashcards.
+- [US Soccer Coaching License Pathway Guide](https://soccer-coaching-license-two.vercel.app/) - Requirements, time and published fees for every U.S. Soccer coaching license level (Grassroots to Pro), plus a 2027 Grassroots transition checker.
 
 ## Contributing
 
