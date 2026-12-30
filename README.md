@@ -78,6 +78,7 @@ Every resource here is free to use. No paywalled courses, no "free trial" tricks
 ## Learning Tools
 
 - [Anki](https://apps.ankiweb.net) - Free, open-source spaced repetition flashcards.
+- [HealthVietnam](https://healthvietnam.com) - Free multilingual clinical reference featuring 60 browser-private calculators, 52 health quizzes across 28 specialties, and public methodology guides without paywalls or registration.
 
 ## Contributing
 
